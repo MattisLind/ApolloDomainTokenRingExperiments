@@ -1,0 +1,119 @@
+Ref,X_px,Y_px,Observation,Value,Type / pinout,Notes
+J1,390,1290,BNC,,,
+J2,390,2310,BNC,,,
+J3,2810,1310,Card edge,,,
+K1,940,1310,Magnecraft,172DIP-108,Relay,
+K2,940,1990,Magnecraft,172DIP-108,Relay,
+T1,982,2300,MCL T1-6,,,
+U1,940,420,DM74S140N,,,
+U2,1920,633,Owner identification,SN75107A,Dual line receiver,
+U3,1385,2190,Owner identification,SN75107A,Dual line receiver,
+U4,2210,2250,NE5532P,,,
+Y1,1550,270,24.000 VM6-5,,,
+Y2,2280,260,24.000 VM6-5,,,
+Q1,1455,609,Owner identification,MV2101,"Varactor, 2 pins",
+Q2,1445,760,Owner identification,MV2101,"Varactor, 2 pins",
+Q3,1300,925,Owner identification,PN3564,Transistor,
+Q4,1630,916,Owner identification,PN3564,Transistor,
+Q5,2385,595,Owner identification,MV2101,"Varactor, 2 pins",
+Q6,2380,744,Owner identification,MV2101,"Varactor, 2 pins",
+Q7,2560,902,Owner identification,PN3564,Transistor,
+Q8,2250,910,Owner identification,PN3564,Transistor,
+Q9,725,1595,Owner identification,2N2907,Transistor,
+L1,1281,645,6.8 uH?,,,
+L2,2535,640,6.8 uH?,,,
+L3,1695,1244,Owner identification,1.0 uH,Inductor,
+L4,2160,1238,Owner identification,1.0 uH,Inductor,
+R1,685,382,orange-orange-brown,330R,,Photo estimate. Check second orange and multiplier
+R2,1920,380,brown-black-red,1k,,Photo estimate.
+R3,1373,403,brown-black-yellow,100k,,Photo estimate.
+R4,1226,693,brown-green-red,1.5k,,Photo estimate.
+R5,1380,686,brown-black-yellow,100k,,Photo estimate.
+R6,1533,694,green-brown-black,51R,,Photo estimate. Check black multiplier
+R7,1606,690,brown-black-brown,100R,,Photo estimate.
+R8,1683,688,brown-black-red,1k,,Photo estimate.
+R9,1458,996,brown-black-red,1k,,Photo estimate.
+R10,1535,996,brown-black-red,1k,,Photo estimate.
+R11,2455,395,brown-black-yellow,100k,,Photo estimate.
+R12,2615,683,brown-green-red,1.5k,,Photo estimate.
+R13,2460,686,brown-black-yellow,100k,,Photo estimate.
+R14,2301,684,green-brown-black,51R,,Photo estimate. Check black multiplier
+R15,2223,679,brown-black-brown,100R,,Photo estimate.
+R16,2070,687,brown-black-red,1k,,Photo estimate.
+R17,2383,984,brown-black-red,1k,,Photo estimate.
+R18,2307,984,brown-black-red,1k,,Photo estimate.
+R19,925,998,brown-black-orange,10k,,Photo estimate.
+R20,925,1541,green-brown-brown,510R,,Photo estimate. Check brown multiplier
+R21,925,1610,green-brown-brown,510R,,Photo estimate. Check brown multiplier
+R22,648,1845,brown-black-brown,100R,,Photo estimate.
+R23,1211,1740,red-red-brown,220R,,Photo estimate. Check red bands
+R24,1283,1815,brown-black-red,1k,,Photo estimate.
+R25,1132,2026,brown-red-brown,120R,,Photo estimate. Check dark bands
+R26,1209,2013,red-red-brown,220R,,Photo estimate. Check red bands
+R27,1544,1932,orange-orange-brown,330R,,Photo estimate.
+R28,1669,1940,brown-black-red,1k,,Photo estimate.
+R29,1797,1937,violet-green-brown,750R,,Photo estimate. Check violet
+R30,1861,1932,orange-orange-brown,330R,,Photo estimate.
+R31,1993,1938,brown-black-red,1k,,Photo estimate.
+R32,2057,1935,brown-green-brown,150R,,Photo estimate. Check green
+R33,2368,1940,red-black-black-brown-brown,2k,,Photo estimate. Reverse gives 110 ohms
+R34,2433,1935,violet-green-brown,750R,,Photo estimate. Check violet
+R35,2564,1920,red-violet-brown,270R,,Photo estimate.
+R36,2624,1915,orange-orange-brown,330R,,Photo estimate.
+R37,2692,1930,orange-brown-blue-brown-brown,3.16k,,Photo estimate. Check direction and brown bands
+R38,1574,2220,yellow-violet-brown,470R,,Photo estimate. Possibly 4.7k if red multiplier
+R39,1865,2220,brown-grey-orange,18k,,Photo estimate. Grey band blends into body
+R40,1995,2216,brown-black-orange,10k,,Photo estimate.
+R41,2056,2216,brown-black-orange,10k,,Photo estimate.
+R42,2368,2220,brown-black-black-red-brown,10k,,Photo estimate. Reverse gives 120 ohms
+R43,2431,2221,orange-brown-blue-brown-brown,3.16k,,Photo estimate. Check direction and brown bands
+R44,2496,2220,blue-blue-green-red-brown,66.5k,,Photo estimate. Check direction
+R45,2564,2226,brown-orange-red-red-brown,13.2k,,Photo estimate. Reverse gives 122k
+R46,1401,2485,brown-black-black,10R,,Photo estimate.
+R47,2149,2456,grey-red-brown,820R,Carbon composition,Owner confirmed value and type. Bands inferred
+RV1,2210,1945,Owner identification,1k,Trimmer,
+C1,1382,966,,,,
+C2,1765,1014,,,,
+C3,1585,1166,,,,
+C4,2478,953,,,,
+C5,2073,1014,,,,
+C6,2250,1164,"Empty, likely missing 39 pF. Compare C3",,,
+C7,2300,1331,Owner identification,10 uF,"Polarized, 16 V",Positive on left in component photo
+C8,2300,1456,Owner identification,10 uF,"Polarized, 16 V",Positive on left in component photo
+C9,2300,1594,Owner identification,10 uF,"Polarized, 16 V",Positive on right in component photo
+C10,2300,1729,Owner identification,10 uF,"Polarized, 16 V",Positive on right in component photo
+C11,1140,1804,Owner identification,82 pF,Capacitor,
+C12,2499,1959,,,,
+C13,1931,2174,Owner identification,3300 pF,Capacitor,
+C14,1931,2275,Owner identification,330 pF,Capacitor,
+C15,2653,2200,Owner identification,1000 pF,Capacitor,
+C16,2480,2445,Owner identification,150 pF,Capacitor,
+D1,1134,1288,Owner identification,1N4148,Diode,Check band
+D2,1923,1947,Owner identification,1N4148,Diode,Check band
+D3,1674,2210,Owner identification,1N4148,Diode,Check band
+D4,1735,2210,Owner identification,1N4148,Diode,Check band
+X1,940,719,Owner identification,100 nF,Glass decoupling capacitor,
+X2,1225,447,Owner identification,100 nF,Glass decoupling capacitor,
+X3,2608,437,Owner identification,100 nF,Glass decoupling capacitor,
+X4,1917,865,Owner identification,100 nF,Glass decoupling capacitor,
+X5,1917,935,Owner identification,100 nF,Glass decoupling capacitor,
+X6,1772,1167,Owner identification,100 nF,Glass decoupling capacitor,
+X7,2080,1167,Owner identification,100 nF,Glass decoupling capacitor,
+X8,942,1076,Owner identification,100 nF,Glass decoupling capacitor,
+X9,1123,1063,Owner identification,100 nF,Glass decoupling capacitor,
+X10,2212,2090,Owner identification,100 nF,Glass decoupling capacitor,
+X11,1144,2414,Owner identification,100 nF,Glass decoupling capacitor,
+X12,1142,2487,Owner identification,100 nF,Glass decoupling capacitor,
+X13,1572,2449,Owner identification,100 nF,Glass decoupling capacitor,
+X14,1741,2401,Owner identification,100 nF,Glass decoupling capacitor,
+X15,1733,2480,Owner identification,100 nF,Glass decoupling capacitor,
+X16,2227,2398,Owner identification,100 nF,Glass decoupling capacitor,
+W1,1763,686,Owner identification,0R,Jumper,
+W2,1688,1007,Owner identification,0R,Jumper,
+W3,2145,684,Owner identification,0R,Jumper,
+W4,2148,1001,Owner identification,0R,Jumper,
+W5,1732,1943,Owner identification,0R,Jumper,
+W6,1395,2408,Owner identification,0R,Jumper,
+P1,1540,1450,Bare 2 x 8 pads,,Unused,
+W7,1098,1960,"Rear wire, inspect endpoints",,,
+W8,1175,1808,"Rear wire, inspect endpoints",,,

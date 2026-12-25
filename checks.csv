@@ -1,0 +1,13 @@
+First pad,Second pad,Reason,Measured ohms
+Q8 bottom,C6 left empty pad,Check counterpart of Q4 bottom to C3 right,
+Q8 top,W4 upper,Possible rework near Q8,
+Q8 middle,R18 upper,Check apparent rear trace,
+Q4 middle,R10 upper,Compare with Q8,
+R3 upper,R11 upper,Do the bias feeds join,
+R5 lower,R13 lower,Check for independent tuning inputs,
+X2 lower,X3 lower,Check apparent shared track above crystals,
+C7 left,C10 left,Confirm common plane,
+C7 right,J3 front 4,Count from top,
+C8 right,J3 front 6,Count from top,
+C9 right,J3 front 8,Count from top,
+C10 right,J3 front 9,Count from top,
